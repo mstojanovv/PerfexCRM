@@ -1,6 +1,6 @@
 # <a href="https://perfexcrm.com">Perfex CRM</a>
 
-Perfex CRM - Main language files for version >= 3.4.1
+Perfex CRM - Main language files for version >= 3.4.2
 
 ### Modules Language Files Repositories
 
